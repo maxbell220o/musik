@@ -1,4 +1,5 @@
 window.PDF_LIBRARY_CONFIG = {
-  title: "PDF-Bibliothek",
-  accessCode: "BITTE-AENDERNn"
+  title: "Liedtexte für Musik",
+  siteUrl: "https://maxbell220o.github.io/musik/",
+  accessCode: "X4QAZKHDSGYMAUAK"
 };

@@ -11,7 +11,7 @@
   const title = config.title || "PDF-Bibliothek";
 
   document.title = `Druckkarte – ${title}`;
-  urlInput.value = new URL("./", window.location.href).href;
+  urlInput.value = config.siteUrl || new URL("./", window.location.href).href;
   codeInput.value = config.accessCode === "BITTE-AENDERN" ? "" : (config.accessCode || "");
 
   function makeTextElement(tagName, className, text) {
