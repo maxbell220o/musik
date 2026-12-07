@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>PDF-Bibliothek</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Startseite"><span>PDF-Bibliothek</span></a>
+      <a class="text-link" href="print.html">Druckkarte erstellen</a>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">Deine Sammlung</p>
+      <h1>PDFs ansehen</h1>
+      <p>Gib den Zugangscode ein, um die bereitgestellten Dokumente zu öffnen.</p>
+    </section>
+
+    <section id="login-panel" class="panel login-panel" aria-labelledby="login-title">
+      <h2 id="login-title">Zugangscode</h2>
+      <form id="login-form">
+        <label for="access-code">Code</label>
+        <div class="input-row">
+          <input id="access-code" name="code" type="password" autocomplete="one-time-code" required>
+          <button type="submit">Anmelden</button>
+        </div>
+        <p id="login-message" class="message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="library-panel" class="panel library-panel" aria-labelledby="library-title" hidden>
+      <div class="library-heading">
+        <div>
+          <p class="eyebrow">Freigegebene Dokumente</p>
+          <h2 id="library-title">Bibliothek</h2>
+        </div>
+        <button id="logout-button" class="button-secondary" type="button">Abmelden</button>
+      </div>
+      <div id="document-list" class="document-list"></div>
+      <p id="library-message" class="message" role="status"></p>
+      <section id="viewer" class="viewer" aria-label="PDF-Vorschau" hidden>
+        <div class="viewer-heading">
+          <h3 id="viewer-title"></h3>
+          <a id="open-pdf" class="text-link" target="_blank" rel="noopener">In neuem Tab öffnen</a>
+        </div>
+        <iframe id="pdf-frame" title="PDF-Vorschau"></iframe>
+      </section>
+    </section>
+
+    <footer class="site-footer">
+      <p>Lege deine PDF-Dateien im Ordner <code>pdfs/</code> ab und trage sie in <code>pdfs.json</code> ein.</p>
+      <p class="notice">Hinweis: GitHub Pages ist statisch. Der Code ist nur eine einfache Zugangsschranke; PDFs im öffentlichen Repository sind weiterhin öffentlich erreichbar.</p>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Druckkarte erstellen</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="qr.js" defer></script>
+  <script src="print.js" defer></script>
+</head>
+<body class="print-page">
+  <main class="print-tool">
+    <a class="text-link back-link" href="./">Zur PDF-Bibliothek</a>
+    <h1>Druckkarte erstellen</h1>
+    <p>Auf jedem A4-Bogen sind 10 größere oder 20 kleinere Kärtchen. Der erste Bogen enthält die Vorderseiten mit QR-Code, der zweite die Rückseiten mit URL und Zugangscode. Beim Drucken A4, Hochformat und doppelseitig „an langer Kante wenden“ wählen; zuerst einen Testdruck machen.</p>
+
+    <form id="card-form" class="panel card-form">
+      <label for="site-url">URL der GitHub-Seite</label>
+      <input id="site-url" name="url" type="url" required>
+      <label for="card-code">Zugangscode</label>
+      <input id="card-code" name="code" type="text" required>
+      <label for="card-count">Kärtchen pro A4-Bogen</label>
+      <select id="card-count" name="count">
+        <option value="10">10 – größer und besser lesbar (empfohlen)</option>
+        <option value="20">20 – kleiner</option>
+      </select>
+      <div class="card-actions">
+        <button type="submit">Vorschau aktualisieren</button>
+        <button id="print-button" class="button-secondary" type="button">Bögen drucken / als PDF speichern</button>
+      </div>
+      <p id="qr-message" class="message" role="status"></p>
+    </form>
+
+    <canvas id="qr-code" class="qr-source" aria-hidden="true"></canvas>
+    <div class="print-sheets" aria-label="Druckvorschau, Vorder- und Rückseiten">
+      <section class="print-sheet print-front" aria-label="Vorderseiten mit QR-Code">
+        <div id="front-grid" class="card-grid"></div>
+      </section>
+      <section class="print-sheet print-back" aria-label="Rückseiten mit Webseite und Zugangscode">
+        <div id="back-grid" class="card-grid"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
