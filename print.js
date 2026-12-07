@@ -87,6 +87,10 @@
       message.textContent = "Bitte URL und Zugangscode eintragen.";
       return false;
     }
+    if (!/^[0-9]{8}$/.test(code)) {
+      message.textContent = "Der Zugangscode muss genau aus 8 Ziffern bestehen.";
+      return false;
+    }
 
     message.textContent = "";
 

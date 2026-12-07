@@ -4,7 +4,7 @@ Eine kleine statische Website für GitHub Pages. Besucher geben einen Zugangscod
 
 ## Einrichten
 
-1. Titel, GitHub-Pages-Adresse und Zugangscode stehen in `config.js`. Bei einer Änderung des Repository-Namens oder der Pages-Adresse muss auch `siteUrl` aktualisiert werden.
+1. Titel, GitHub-Pages-Adresse und der achtstellige Zahlencode stehen in `config.js`. Bei einer Änderung des Repository-Namens oder der Pages-Adresse muss auch `siteUrl` aktualisiert werden.
 2. PDF-Dateien in den Ordner `pdfs/` legen. Unterordner werden ebenfalls durchsucht.
 3. Das Projekt in ein GitHub-Repository pushen. Unter **Settings → Pages** als Quelle **GitHub Actions** auswählen. Der Workflow erstellt automatisch die Dokumentliste und veröffentlicht die Website nach jedem Push auf `main`.
 4. Nach erfolgreichem Workflow die veröffentlichte Seite unter `https://maxbell220o.github.io/musik/` öffnen. URL und Zugangscode sind auf der Druckkarten-Seite vorausgefüllt.

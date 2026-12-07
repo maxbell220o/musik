@@ -19,7 +19,7 @@
       <label for="site-url">URL der GitHub-Seite</label>
       <input id="site-url" name="url" type="url" required>
       <label for="card-code">Zugangscode</label>
-      <input id="card-code" name="code" type="text" required>
+      <input id="card-code" name="code" type="text" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" required>
       <label for="card-count">Kärtchen pro A4-Bogen</label>
       <select id="card-count" name="count">
         <option value="10">10 – größer und besser lesbar (empfohlen)</option>

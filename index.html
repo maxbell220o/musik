@@ -27,7 +27,7 @@
       <form id="login-form">
         <label for="access-code">Code</label>
         <div class="input-row">
-          <input id="access-code" name="code" type="password" autocomplete="one-time-code" required>
+          <input id="access-code" name="code" type="password" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" autocomplete="one-time-code" required>
           <button type="submit">Anmelden</button>
         </div>
         <p id="login-message" class="message" role="status" aria-live="polite"></p>
